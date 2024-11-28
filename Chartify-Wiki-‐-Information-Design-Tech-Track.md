@@ -468,3 +468,9 @@ Tijden dit project heb ik mijn passie voor muziek gecombineerd met mijn technisc
 De grootste uitdaging was het inloggen van verschillende gebruikers. Ik heb hier ontzettend lang mee geworsteld, tot op de dag van vandaag. Uiteindelijk bleek het niet zo complex te zijn als ik dacht. Daarnaast was woensdag 28 november een flinke tegenslag, omdat Spotify besloot haar endpoints aan te passen. Dit zorgde ervoor dat de lijngrafiek volledig kapot ging, en features zoals het tonen van aanbevelingen en het afspelen van nummers tijdens het hoveren onbruikbaar werden. Ik baalde hier enorm van, en het kostte me veel tijd om te achterhalen waar het probleem lag. Na een [post op de Spotify Community](https://developer.spotify.com/blog/2024-11-27-changes-to-the-web-api) werd het duidelijk dat dit de nieuwe richting was die Spotify was ingeslagen. Helaas zijn veel mensen hierdoor getroffen, zoals te lezen [is in dit topic.](https://community.spotify.com/t5/Spotify-for-Developers/Changes-to-Web-API/td-p/6540414) Net voor de deadline heb ik mijn visualisaties kunnen aanpassen en ben ik alsnog heel blij met het eindresultaat.
 
 Mijn app stelt gebruikers in staat om hun luistergedrag te analyseren op een manier die zowel visueel als interactief is. Het project heeft me niet alleen technisch uitgedaagd, maar ook mijn vermogen om creatieve oplossingen te bedenken bij het werken met real-time data versterkt. 
+
+* [Hoofdstuk 1](#hoofdstuk-1)
+* [Subhoofdstuk 1.1](#subhoofdstuk-11)
+* [Subsubhoofdstuk 1.1.1](#subsubhoofdstuk-111)
+* [Hoofdstuk 2](#hoofdstuk-2)
+* [Subhoofdstuk 2.1](#subhoofdstuk-21)
