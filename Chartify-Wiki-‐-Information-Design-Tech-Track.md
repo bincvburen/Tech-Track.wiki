@@ -1,7 +1,7 @@
 
 # Information Design Tech Track
 
-In deze wiki documenteer ik mijn technisch onderzoek, waarbij ik mijn keuzes verdedig, alternatieven bespreek en mijn voortgang en uitdagingen tijdens de ontwikkeling van mijn applicatie uitgebreid beschrijf. Open het [ReadMe Bestand](https://github.com/bincvburen/Tech-Track/blob/main/README.md) om de app te gebruiken.
+In deze wiki documenteer ik mijn technisch onderzoek, waarbij ik mijn keuzes verdedig, alternatieven bespreek en mijn voortgang en uitdagingen tijdens de ontwikkeling van mijn applicatie uitgebreid beschrijf. Open het [ReadMe Bestand](README.md) om de app te gebruiken.
 
 ## Concept
 
@@ -10,7 +10,7 @@ In deze wiki documenteer ik mijn technisch onderzoek, waarbij ik mijn keuzes ver
 #### Muziek
 Muziek is al van jongs af aan een grote passie van me, wat niet vreemd is aangezien ik opgegroeid ben in een muzikaal gezin. Zelf ben ik DJ en draai ik regelmatig op de leukste feestjes. Veel inspiratie haal ik dan ook van Spotify. Elk jaar kijk ik uit naar mijn Spotify Wrapped, en op een gegeven moment vroeg ik me af of ik iets met al die data kon doen. Zo ontdekte ik de Spotify API, waarmee ik allerlei gegevens uit je account kan halen en op een visuele manier kan presenteren.
 
-#### Vluchten
+#### Vliegtuigen
 Vliegen is voor mij iets wat ik regelmatig doe, aangezien mijn moeder senior purser is. Het was altijd een avontuur om samen met haar op verschillende plekken te komen. Door die ervaring ben ik geïnteresseerd geraakt in alles rondom vliegvelden en luchtvaart. Onlangs ontdekte ik de Schiphol API, waarmee je allerlei informatie over vluchten kunt ophalen. Het leek me een interessante uitdaging om met deze data te werken en deze visueel weer te geven.
 
 ## Onderzoeksvraag
@@ -39,7 +39,7 @@ Per nummer haal ik de volgende gegevens op:
 - Energie-niveau
 - Populariteit
 
-### Voorbeeld van de gegevens
+### Voorbeeld van een `Track Object`
 
 ```json
 {
@@ -430,3 +430,9 @@ Op 19 november heb ik feedback ontvangen van Sep en Camil.
 Alle punten heb ik verwerkt en ik ben blij dat ze deze hebben aangekaart. Zelf kijk je toch over dingen heen als je er continu mee bezig bent. Vooral het verbeteren van de fetch en het verkleinen van de componenten vond ik een zeer goede vooruitgang. De rest van de feedback maakt de gebruikerservaring beter en zijn vooral details.
 
 Nadat ik de componenten opnieuw had ingedeeld en de fetch dynamisch heb kunnen maken, kon ik meerdere filteropties toevoegen. Ik kreeg al snel de smaak te pakken en van één filteroptie kwamen er al snel drie. Deze filteropties heb ik eerder in het document al uitgelegd.
+
+# Eindproduct 
+
+Het eindproduct staat [live op mijn Vercel site.](https://vercel.com/bincs-projects/tech-track)
+
+![Alternatieve tekst](https://github.com/bincvburen/Tech-Track/blob/main/static/images/bubble.png)
