@@ -1,7 +1,7 @@
 
 # Information Design Tech Track
 
-In deze wiki documenteer ik mijn technisch onderzoek, waarbij ik mijn keuzes verdedig, alternatieven bespreek en mijn voortgang en uitdagingen tijdens de ontwikkeling van mijn applicatie uitgebreid beschrijf. Open het [ReadMe Bestand](README.md) om de app te gebruiken.
+In deze wiki documenteer ik mijn technisch onderzoek, waarbij ik mijn keuzes verdedig, alternatieven bespreek en mijn voortgang en uitdagingen tijdens de ontwikkeling van mijn applicatie uitgebreid beschrijf. Open het [ReadMe Bestand](https://github.com/bincvburen/Tech-Track/blob/main/README.md) om de app te gebruiken.
 
 ## Concept
 
